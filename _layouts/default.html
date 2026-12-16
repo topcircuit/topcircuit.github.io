@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="https://github.com/topcircuit.png?size=64">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Orbitron:wght@600;800&family=JetBrains+Mono&display=swap">
+{% seo %}
+<style>
+:root{--bg:#0c100e;--panel:#141a17;--line:#26302b;--text:#e9efeb;--dim:#a3b0a8;--green:#4ade80;--amber:#f5b544;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,system-ui,sans-serif}
+a{color:var(--green);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+h1,h2{font-family:Orbitron,Inter,sans-serif;line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(1.8rem,5vw,3rem);font-weight:800;margin:0 0 1rem}
+h2{font-size:1.45rem;font-weight:600;margin:2.8rem 0 1rem}
+h3{font-size:1.05rem;margin:0 0 .3rem;line-height:1.4}
+img{max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
+header .wrap{display:flex;align-items:center;gap:8px 24px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font:800 1.05rem Orbitron,sans-serif;color:var(--text);text-decoration:none;margin-right:auto}
+.brand img{width:36px;height:36px;border-radius:50%}
+nav{display:flex;gap:4px 18px;flex-wrap:wrap}
+nav a{color:var(--dim);text-decoration:none;font-size:.95rem;padding:4px 0;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current]{color:var(--text);border-color:var(--green)}
+main{padding-top:48px;padding-bottom:72px;min-height:65vh}
+.lead{font-size:1.12rem;color:var(--dim);max-width:60ch;margin:0 0 1.5rem}
+.hero{display:grid;grid-template-columns:1.15fr 1fr;gap:48px;align-items:center;padding:24px 0 32px}
+.btn{display:inline-block;padding:11px 20px;border-radius:8px;background:var(--green);color:#06210f;font-weight:600;text-decoration:none;margin:0 10px 10px 0}
+.btn.alt{background:none;color:var(--text);border:1px solid #46564d}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px;color:var(--text);text-decoration:none}
+a.card:hover{border-color:var(--green)}
+.card p{margin:0;color:var(--dim);font-size:.94rem}
+.meta{color:var(--dim);font-size:.88rem}
+.lookup{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:22px}
+.lookup label{font-weight:600;display:block;margin-bottom:8px}
+select,input[type=search]{width:100%;background:var(--bg);color:var(--text);border:1px solid #46564d;border-radius:8px;padding:11px 12px;font:inherit}
+.lookup dl{margin:16px 0 0;display:grid;grid-template-columns:auto 1fr;gap:9px 18px}
+.lookup dt{color:var(--dim)}
+.lookup dd{margin:0;font-family:JetBrains Mono,monospace;font-size:.92rem}
+.prose{max-width:760px}
+.prose li{margin:.3rem 0}
+.prose h3{margin-top:1.8rem}
+pre{background:#080b09;border:1px solid var(--line);border-radius:10px;padding:16px;overflow:auto;font-size:.88rem;line-height:1.55}
+code{font-family:JetBrains Mono,monospace}
+.prose table{border-collapse:collapse;width:100%;display:block;overflow-x:auto;margin:1rem 0}
+.prose th,.prose td{text-align:left;padding:9px 14px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.prose th{color:var(--dim);font-weight:500}
+blockquote{margin:1.4rem 0;padding:12px 18px;background:#241c0c;border:1px solid #5a4415;border-radius:10px}
+blockquote p{margin:0}
+.empty{color:var(--dim)}
+footer{border-top:1px solid var(--line);padding:36px 0;color:var(--dim);font-size:.94rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px 56px}
+footer p{margin:.2rem 0}
+footer .first{margin-right:auto;max-width:38ch}
+[hidden]{display:none!important}
+@media(max-width:800px){.hero{grid-template-columns:1fr;gap:28px;padding-top:0}header{position:static}main{padding-top:32px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="/"><img src="https://github.com/topcircuit.png?size=80" alt="">TopCircuit</a>
+<nav aria-label="Main">
+{% assign links = "Products,/products/|Projects,/projects/|Docs,/docs/|Topics,/topics/|Blog,/blog/|Contact,/contact/" | split: "|" %}{% for l in links %}{% assign p = l | split: "," %}<a href="{{ p[1] }}"{% if page.url contains p[1] %} aria-current="page"{% endif %}>{{ p[0] }}</a>
+{% endfor %}</nav>
+</div></header>
+<main class="wrap">
+{% if page.prose or page.date %}<article class="prose">
+<h1>{{ page.title }}</h1>
+{% if page.date %}<p class="meta">{{ page.date | date: "%-d %B %Y" }}</p>{% endif %}
+{{ content }}
+{% if page.shop %}<p><a class="btn" href="https://topcircuit.in/{{ page.shop }}">See parts on topcircuit.in</a></p>{% endif %}
+</article>{% else %}{{ content }}{% endif %}
+</main>
+<footer><div class="wrap">
+<div class="first"><p><strong>TopCircuit</strong></p><p>Electronics for makers, students and labs across India. Orders, live prices and stock are on <a href="https://topcircuit.in">topcircuit.in</a>.</p></div>
+<div><p><a href="https://instagram.com/topcircuit.in">Instagram</a></p><p><a href="https://youtube.com/@topcircuit_in">YouTube</a></p><p><a href="https://x.com/TopCircuit07">X</a></p></div>
+<div><p><a href="mailto:support@topcircuit.in">support@topcircuit.in</a></p><p><a href="tel:+918789033735">+91 87890 33735</a></p><p>Mon to Sat, 9:30 AM to 6:30 PM</p></div>
+</div></footer>
+</body>
+</html>
