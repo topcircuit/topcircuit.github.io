@@ -1,0 +1,46 @@
+---
+title: Electronics parts and project guides
+description: Arduino, ESP32, sensors, motors and batteries, with pinouts, wiring guides and projects from TopCircuit.
+---
+<section class="hero">
+<div>
+<h1>Find the part. Wire it right.</h1>
+<p class="lead">Boards, sensors, motors and batteries from <a href="https://topcircuit.in">TopCircuit</a>, with pinouts and working code to get your project running.</p>
+<a class="btn" href="https://topcircuit.in/shop">Shop on topcircuit.in</a><a class="btn alt" href="/docs/">Read the guides</a>
+</div>
+<div class="lookup">
+<label for="board">Which board are you wiring?</label>
+<select id="board"></select>
+<dl aria-live="polite"><dt>Logic</dt><dd id="p0"></dd><dt>I2C SDA, SCL</dt><dd id="p1"></dd><dt>SPI</dt><dd id="p2"></dd><dt>PWM</dt><dd id="p3"></dd></dl>
+<p style="margin:16px 0 0"><a id="pl" href="https://topcircuit.in/pinouts">Full pinout on topcircuit.in</a></p>
+</div>
+</section>
+<h2>Shop by category</h2>
+<div class="grid">{% for c in site.data.categories %}<a class="card" href="/products/#{{ c.slug }}"><h3>{{ c.name }}</h3><p>{{ c.about }}</p></a>{% endfor %}</div>
+<h2>Wiring guides</h2>
+{% assign docs = site.pages | where_exp: "p", "p.group" | sort: "order" %}
+<div class="grid">{% for d in docs limit: 6 %}<a class="card" href="{{ d.url }}"><h3>{{ d.title }}</h3><p>{{ d.description }}</p></a>{% endfor %}</div>
+<p><a href="/docs/">All guides</a></p>
+<h2>Projects to build</h2>
+<div class="grid">{% for p in site.data.projects limit: 6 %}<a class="card" href="https://topcircuit.in/projects/{{ p.slug }}"><h3>{{ p.name }}</h3><p>{{ p.about }}</p><p class="meta">{{ p.level }}, {{ p.mins }} min</p></a>{% endfor %}</div>
+<p><a href="/projects/">More projects</a></p>
+<h2>From the blog</h2>
+<div class="grid">{% for p in site.posts limit: 3 %}<a class="card" href="{{ p.url }}"><h3>{{ p.title }}</h3><p>{{ p.description }}</p></a>{% endfor %}</div>
+<h2>Buying for a lab or class?</h2>
+<p class="lead">TopCircuit gives GST invoices and bulk quotations to colleges and businesses. <a href="https://topcircuit.in/quotation">Request a quotation</a>.</p>
+<script>
+(function(){
+var B=[
+['Arduino UNO R3','5V','A4, A5','11 MOSI, 12 MISO, 13 SCK','3, 5, 6, 9, 10, 11','arduino-uno-r3'],
+['Arduino Nano V3','5V','A4, A5','11 MOSI, 12 MISO, 13 SCK','3, 5, 6, 9, 10, 11','arduino-nano-v3'],
+['Arduino Mega 2560','5V','20, 21','51 MOSI, 50 MISO, 52 SCK','2 to 13, 44 to 46','arduino-mega-2560'],
+['ESP32 DevKit V1','3.3V','GPIO 21, 22','23 MOSI, 19 MISO, 18 SCK','Any output GPIO','esp32-nodemcu'],
+['ESP8266 NodeMCU','3.3V','D2, D1','D7 MOSI, D6 MISO, D5 SCK','D1 to D8 (software)','esp8266-nodemcu'],
+['Raspberry Pi Pico','3.3V','GP4, GP5','GP19 TX, GP16 RX, GP18 SCK','Any GPIO','raspberry-pi-pico'],
+['STM32 Blue Pill','3.3V','PB7, PB6','PA7 MOSI, PA6 MISO, PA5 SCK','PA0 to PA3, PA6, PA7, more','stm32-blue-pill']];
+var s=document.getElementById('board');
+B.forEach(function(b,i){s.add(new Option(b[0],i))});
+function show(){var b=B[s.value];for(var i=0;i<4;i++)document.getElementById('p'+i).textContent=b[i+1];document.getElementById('pl').href='https://topcircuit.in/pinouts/'+b[5]}
+s.onchange=show;show();
+})();
+</script>

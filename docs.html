@@ -1,0 +1,7 @@
+---
+title: Docs
+description: Pinouts, wiring tables and example code for common electronics parts.
+---
+<h1>Docs</h1>
+<p class="lead">Short guides with a wiring table, code and the mistakes to avoid. Interactive pin maps are on the <a href="https://topcircuit.in/pinouts">TopCircuit pinout pages</a>.</p>
+{% assign docs = site.pages | where_exp: "p", "p.group" | sort: "order" %}{% assign g = "" %}{% for d in docs %}{% if d.group != g %}{% unless forloop.first %}</div>{% endunless %}<h2>{{ d.group }}</h2><div class="grid">{% assign g = d.group %}{% endif %}<a class="card" href="{{ d.url }}"><h3>{{ d.title }}</h3><p>{{ d.description }}</p></a>{% endfor %}</div>

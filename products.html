@@ -1,0 +1,22 @@
+---
+title: Products
+description: Popular boards, sensors, motors, displays and power parts from TopCircuit.
+---
+<h1>Products</h1>
+<p class="lead">Popular parts from the <a href="https://topcircuit.in/shop">TopCircuit store</a>. Each one opens its page on topcircuit.in with the live price and stock.</p>
+<label for="q">Search these parts</label>
+<input id="q" type="search" placeholder="Try ESP32, relay or servo" style="margin-top:8px">
+<p class="empty" id="none" hidden>No match here. <a href="https://topcircuit.in/shop">Search the full store</a>.</p>
+{% for c in site.data.categories %}<section class="sec" id="{{ c.slug }}">
+<h2>{{ c.name }}</h2>
+<div class="grid">{% assign items = site.data.products | where: "cat", c.slug %}{% for p in items %}<a class="card" href="https://topcircuit.in/product/{{ p.slug }}"><h3>{{ p.name }}</h3><p>{{ p.use }}</p></a>{% endfor %}</div>
+<p><a href="https://topcircuit.in/category/{{ c.slug }}">All {{ c.name | downcase }} on TopCircuit</a></p>
+</section>
+{% endfor %}
+<script>
+document.getElementById('q').addEventListener('input',function(){
+var q=this.value.trim().toLowerCase(),any=false;
+document.querySelectorAll('.sec').forEach(function(s){var n=0;s.querySelectorAll('.card').forEach(function(c){var ok=c.textContent.toLowerCase().indexOf(q)>-1;c.hidden=!ok;if(ok)n++});s.hidden=!n;if(n)any=true});
+document.getElementById('none').hidden=any;
+});
+</script>

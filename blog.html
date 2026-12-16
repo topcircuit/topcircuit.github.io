@@ -1,0 +1,13 @@
+---
+title: Blog
+description: Practical electronics advice from TopCircuit.
+---
+<h1>Blog</h1>
+<div class="grid">{% for p in site.posts %}<a class="card" href="{{ p.url }}"><h3>{{ p.title }}</h3><p>{{ p.description }}</p><p class="meta">{{ p.date | date: "%-d %B %Y" }}</p></a>{% endfor %}</div>
+<h2>On the TopCircuit blog</h2>
+<div class="grid">
+<a class="card" href="https://topcircuit.in/blog/arduino-air-defence-system-radar"><h3>Arduino ultrasonic radar</h3><p>A sweeping radar display with an UNO, SG90 servo and HC-SR04.</p></a>
+<a class="card" href="https://topcircuit.in/blog/arduino-ide-download-setup-guide"><h3>Arduino IDE setup</h3><p>Install the IDE and USB drivers, then upload Blink.</p></a>
+<a class="card" href="https://topcircuit.in/blog/mastering-l293d-motor-driver-wiring-guide"><h3>L293D wiring and code</h3><p>Control two DC motors from one driver chip.</p></a>
+</div>
+<p><a href="https://topcircuit.in/blog">Visit the TopCircuit blog</a></p>

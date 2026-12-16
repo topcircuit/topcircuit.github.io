@@ -1,0 +1,9 @@
+---
+title: Projects
+description: Arduino and ESP32 projects for beginners and beyond, with code and circuits on TopCircuit.
+---
+<h1>Projects</h1>
+<p class="lead">Pick one that fits your evening. Each opens the full build, code and circuit on <a href="https://topcircuit.in/projects">TopCircuit</a>.</p>
+{% assign levels = "Beginner,Intermediate,Advanced" | split: "," %}{% for l in levels %}<h2>{{ l }}</h2>
+<div class="grid">{% assign items = site.data.projects | where: "level", l %}{% for p in items %}<a class="card" href="https://topcircuit.in/projects/{{ p.slug }}"><h3>{{ p.name }}</h3><p>{{ p.about }}</p><p class="meta">{{ p.board }}, {{ p.mins }} min</p></a>{% endfor %}</div>
+{% endfor %}

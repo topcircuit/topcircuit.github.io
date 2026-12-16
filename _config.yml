@@ -1,0 +1,24 @@
+title: TopCircuit
+tagline: Electronics parts and project guides for makers in India
+description: Arduino, ESP32, sensors, motors and batteries, with pinouts, wiring guides and projects from TopCircuit.
+url: https://topcircuit.github.io
+logo: https://github.com/topcircuit.png
+permalink: pretty
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+  - jekyll-feed
+defaults:
+  - scope: {path: ""}
+    values: {layout: default}
+  - scope: {path: "", type: posts}
+    values: {permalink: "/blog/:title/"}
+social:
+  name: TopCircuit
+  links:
+    - https://topcircuit.in
+    - https://instagram.com/topcircuit.in
+    - https://youtube.com/@topcircuit_in
+    - https://x.com/TopCircuit07
+    - https://github.com/topcircuit
+exclude: [README.md]
