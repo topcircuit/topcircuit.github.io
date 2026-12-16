@@ -1,0 +1,51 @@
+slug,cat,name,use
+arduino-uno-r3,development-boards,Arduino UNO R3 + USB cable,The easiest first board. ATmega328P at 5V.
+arduino-nano-v3,development-boards,Arduino Nano V3.0,UNO-class chip in a breadboard-size board.
+arduino-mega-2560,development-boards,Arduino Mega 2560 R3,54 digital pins for larger builds.
+arduino-pro-mini,development-boards,Arduino Pro Mini,Small board for finished projects. Needs a USB-serial adapter.
+esp32-devkit-v1,development-boards,ESP32 DevKit V1,Wi-Fi and Bluetooth with dual cores.
+esp32-cam,development-boards,ESP32-CAM,ESP32 with a camera connector and SD slot.
+esp32-s3,development-boards,ESP32-S3,Dual-core ESP32 with native USB.
+esp32-c3,development-boards,ESP32-C3,Compact RISC-V board with Wi-Fi and BLE.
+esp8266-nodemcu,development-boards,ESP8266 NodeMCU,Simple Wi-Fi board for home automation.
+stm32-blue-pill,development-boards,STM32 Blue Pill,32-bit ARM Cortex-M3 board.
+hc-sr04,sensors,HC-SR04 ultrasonic sensor,Measures distance from about 2 cm to 4 m.
+dht11-sensor-module,sensors,DHT11 module,Basic temperature and humidity.
+dht22-sensor,sensors,DHT22 sensor,Wider range and better accuracy than DHT11.
+hc-sr501-pir-motion-sensor,sensors,HC-SR501 PIR sensor,Detects people by infrared movement.
+mq-2-gas-smoke-sensor-module,sensors,MQ-2 gas and smoke module,Responds to LPG and smoke. For learning projects.
+mq135-air-quality-sensor,sensors,MQ135 air quality sensor,Shows air quality trends.
+mpu6050,sensors,MPU6050,3-axis gyro and accelerometer over I2C.
+tcrt5000-ir-sensor,sensors,TCRT5000 IR sensor,Short-range reflective sensor for line followers.
+ir-sensor-module,sensors,IR sensor module,Simple obstacle detection.
+ldr-sensor-module,sensors,LDR module,Detects light and dark.
+l298n-motor-driver-module,robotics-motion,L298N motor driver,Runs two DC motors with speed and direction.
+l293d-motor-driver-ic,robotics-motion,L293D driver IC (DIP-16),Dual H-bridge for small DC motors.
+servo-sg90,robotics-motion,SG90 servo,Light servo for small mechanisms.
+mg996r-servo-motor,robotics-motion,MG996R servo,Metal-gear servo for heavier loads.
+nema-17-stepper-motor,robotics-motion,NEMA 17 stepper motor,Precise steps for CNC and 3D printers.
+a4988-stepper-motor-driver,robotics-motion,A4988 stepper driver,Step and direction control for bipolar steppers.
+1000-kv-bldc-motor,robotics-motion,1000 KV BLDC motor,Brushless motor for drones.
+bldc-esc,robotics-motion,BLDC ESC,Speed controller for brushless motors.
+096-oled-display,displays-leds,0.96 inch OLED display,128 x 64 pixels. Sharp text with little wiring.
+lcd-16x2-i2c,displays-leds,16x2 LCD with I2C,Two lines of text on two signal wires.
+tft-lcd-display,displays-leds,TFT LCD display,Colour graphics for interfaces.
+max7219,displays-leds,MAX7219,Driver for LED matrix and 7-segment displays.
+ws2812b-led-strip,displays-leds,WS2812B LED strip,Every LED addressable from one data pin.
+hc-05-bluetooth-module,communication,HC-05 Bluetooth module,Serial link to an Android phone.
+nrf24l01-module,communication,nRF24L01 module,2.4 GHz link between two boards.
+sim800l-gsm-module,communication,SIM800L GSM module,SMS and calls over 2G.
+rc522-rfid-module,communication,RC522 RFID module,Reads 13.56 MHz cards over SPI.
+lora-sx1278,communication,LoRa SX1278,Long-range low-power data.
+18650-battery,power-supply-battery,18650 battery,Rechargeable 3.7V lithium-ion cell.
+tp4056-charging-module,power-supply-battery,TP4056 charging module,Charges one lithium cell from 5V.
+lm2596-buck-converter,power-supply-battery,LM2596 buck converter,Steps a higher DC voltage down.
+buck-boost-converter,power-supply-battery,Buck-boost converter,Holds an output when input goes above or below it.
+1-channel-5v-relay-module,relays-switches,1-channel 5V relay,Switch one load. With optocoupler.
+2-channel-relay-module,relays-switches,2-channel relay module,Switch two loads.
+4-channel-relay-module,relays-switches,4-channel relay module,Switch four loads.
+8-channel-relay-module,relays-switches,8-channel relay module,Switch eight loads.
+breadboard-and-jumper-wires,tools-workshop,Breadboard and jumper wires,Build circuits without soldering.
+jumper-wires-male-to-female,tools-workshop,Male to female jumper wires,40-piece ribbon for modules.
+soldering-iron-kit,tools-workshop,Soldering iron kit,For permanent joints.
+soldering-wire-material,tools-workshop,Soldering wire,Solder for electronics work.

@@ -1,0 +1,9 @@
+slug,name,about
+development-boards,Development boards,Arduino and ESP32 and STM32 boards
+sensors,Sensors,Distance and motion and gas and climate
+robotics-motion,Robotics and motion,Motors and servos and drivers
+displays-leds,Displays and LEDs,OLED and LCD and addressable LEDs
+communication,Wireless and RFID,Bluetooth and LoRa and GSM and RFID
+power-supply-battery,Power and battery,Cells and chargers and converters
+relays-switches,Relays,One to eight channel modules
+tools-workshop,Tools and wiring,Soldering and jumpers and breadboards

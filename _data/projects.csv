@@ -1,0 +1,23 @@
+slug,level,board,mins,name,about
+arduino-led-blink,Beginner,Arduino UNO,15,LED blink with 220Ω resistor,Your first sketch: one LED on pin 13.
+push-button-input-pullup-arduino,Beginner,Arduino UNO,15,Push button with INPUT_PULLUP,Read a button without an extra resistor.
+potentiometer-led-dimmer-pwm,Beginner,Arduino UNO,20,LED dimmer with potentiometer,Turn a knob to fade an LED.
+rgb-led-colour-mixer-arduino,Beginner,Arduino UNO,20,RGB LED colour mixer,Mix three PWM channels into any colour.
+arduino-traffic-light-controller,Beginner,Arduino UNO,25,Traffic light controller,Time red and yellow and green like a signal.
+ldr-automatic-night-light,Beginner,Arduino UNO,25,Automatic night light,An LDR turns the light on after dark.
+sg90-servo-motor-control-arduino,Beginner,Arduino UNO,20,SG90 servo control,Sweep a servo from 0 to 180 degrees.
+16x2-i2c-lcd-display-arduino,Beginner,Arduino UNO,20,16x2 I2C LCD,Print your own messages on an LCD.
+dht11-temperature-humidity-monitor,Beginner,Arduino UNO,25,Temperature and humidity monitor,Log DHT11 readings with a heat warning.
+hc-sr04-ultrasonic-distance-meter,Beginner,Arduino UNO,30,Ultrasonic distance meter,Buzzer sounds when something comes within 20 cm.
+pir-motion-security-alarm,Beginner,Arduino UNO,30,PIR motion alarm,Movement sets off a buzzer and an LED.
+mq2-gas-smoke-detector-arduino,Beginner,Arduino UNO,30,MQ-2 gas and smoke detector,Alert when a reading passes your threshold.
+seven-segment-display-counter,Beginner,Arduino UNO,35,7-segment counter,Count from 0 to 9 using a lookup table.
+i2c-oled-display-ssd1306-arduino,Intermediate,Arduino UNO,30,SSD1306 OLED display,Show text on a 128 x 64 screen.
+arduino-relay-module-control,Intermediate,Arduino UNO,30,Relay module control,Switch a load and handle active-low inputs.
+l298n-dc-motor-speed-direction,Intermediate,Arduino UNO,35,DC motor with L298N,Control speed and direction.
+automatic-plant-watering-system,Intermediate,Arduino UNO,60,Automatic plant watering,A pump runs when the soil gets dry.
+obstacle-avoiding-robot-arduino,Intermediate,Arduino UNO,120,Obstacle avoiding robot,Two wheels and an ultrasonic sensor.
+line-follower-robot-arduino,Intermediate,Arduino UNO,120,Line follower robot,Follow a black line with two IR sensors.
+bluetooth-controlled-car-hc05,Intermediate,Arduino UNO,150,Bluetooth controlled car,Drive from an Android phone.
+rfid-door-lock-rc522-arduino,Advanced,Arduino UNO,90,RFID door lock,A servo latch opens for authorised cards.
+esp32-wifi-weather-web-server,Advanced,ESP32,60,Wi-Fi weather station,See DHT11 readings in a browser.
