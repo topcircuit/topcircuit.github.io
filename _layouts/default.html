@@ -28,7 +28,7 @@ header .wrap{display:flex;align-items:center;gap:8px 24px;padding-top:12px;paddi
 nav{display:flex;gap:4px 18px;flex-wrap:wrap}
 nav a{color:var(--dim);text-decoration:none;font-size:.95rem;padding:4px 0;border-bottom:2px solid transparent}
 nav a:hover,nav a[aria-current]{color:var(--text);border-color:var(--green)}
-main{padding-top:48px;padding-bottom:72px;min-height:65vh}
+main.wrap{padding-top:48px;padding-bottom:72px;min-height:65vh}
 .lead{font-size:1.12rem;color:var(--dim);max-width:60ch;margin:0 0 1.5rem}
 .hero{display:grid;grid-template-columns:1.15fr 1fr;gap:48px;align-items:center;padding:24px 0 32px}
 .btn{display:inline-block;padding:11px 20px;border-radius:8px;background:var(--green);color:#06210f;font-weight:600;text-decoration:none;margin:0 10px 10px 0}
@@ -60,7 +60,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:20px 56px}
 footer p{margin:.2rem 0}
 footer .first{margin-right:auto;max-width:38ch}
 [hidden]{display:none!important}
-@media(max-width:800px){.hero{grid-template-columns:1fr;gap:28px;padding-top:0}header{position:static}main{padding-top:32px}}
+@media(max-width:800px){.hero{grid-template-columns:1fr;gap:28px;padding-top:0}header{position:static}main.wrap{padding-top:32px}}
 </style>
 </head>
 <body>
